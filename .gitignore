@@ -1,0 +1,13 @@
+*.apk
+*.log
+tools/
+local.properties
+.gradle/
+build/
+app/build/
+spike/build/
+spike/app/build/
+.idea/
+*.iml
+*.db
+app-log.txt
